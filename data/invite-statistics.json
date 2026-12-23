@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "source": "GitHub issue search",
+  "searchTerms": ["muse", "uses left"],
+  "downloadedResults": 978,
+  "readablePosts": 786,
+  "distinctCodes": 174,
+  "latestReportedUsesLeft": 3798,
+  "atLeast25UsesLeftPercentRounded": 59,
+  "firstShared": [
+    {"period": "before 2026-12-16", "codes": 40, "initiallyReportedAtMost3Left": 0},
+    {"period": "2026-12-16 or later", "codes": 134, "initiallyReportedAtMost3Left": 24}
+  ],
+  "notes": "Historical self-reports. First observed post dates are not registration dates. No user identifiers or codes."
+}
